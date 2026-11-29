@@ -750,6 +750,7 @@
     "fixed-value-state": {
       "source": "assets/home/showcase-aura.png",
       "sha256": "73796c8595f48d3f3abee39f1a26203ea45a55d22004c3fce8ca04f20f0f8205",
+      "sourceRevision": "45fee20533707b8585c183baf18733adfab60fe2",
       "crop": [
         0,
         74,
@@ -1742,6 +1743,7 @@
     "overlay-text-content": {
       "source": "assets/home/showcase-aura.png",
       "sha256": "73796c8595f48d3f3abee39f1a26203ea45a55d22004c3fce8ca04f20f0f8205",
+      "sourceRevision": "45fee20533707b8585c183baf18733adfab60fe2",
       "crop": [
         7,
         324,

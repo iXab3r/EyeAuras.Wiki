@@ -115,7 +115,7 @@ A `static pointer` is an address you can reliably reconstruct from something mor
 - a module export
 - the address of a global object inside a specific module
 
-Simple example:
+An illustration for an already opened `process`: the input is the `game.exe` module and an RVA `0x123456`, known for its version, that holds a 64-bit pointer. It is not an address to try on an arbitrary game. `GetProcessModule` needs `using EyeAuras.Memory.Scaffolding;`.
 
 ```csharp
 var mainModule = process.GetProcessModule("game.exe");
@@ -123,7 +123,7 @@ var playerManagerPtrAddress = new IntPtr(mainModule.BaseAddress.ToInt64() + 0x12
 var playerManager = process.Memory.ReadPointer(playerManagerPtrAddress);
 ```
 
-The idea is that the module base can change between launches, but the `RVA` inside that module stays the same. So in practice, we usually think like this:
+The idea is that the module base can change between launches, but the `RVA` inside the same version of the image stays the same; an update to the program can change it. So we usually do not think like this:
 
 - “I need address `0x12345678`”
 
