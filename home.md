@@ -33,7 +33,7 @@ An aura keeps checking a condition: is the image found, is the window active, is
 
 Conditions are called triggers. The simplest one is [Fixed Value](/en/triggers/fixed-value), a good place to start.
 
-![Status monitor aura with a Fixed Value trigger and a Text overlay](/assets/home/showcase-aura.png)
+![Session monitor aura with sound actions](/assets/home/showcase-aura.png)
 
 ### Behavior tree — complex logic
 
@@ -47,7 +47,7 @@ Not sure which one to pick? Here is a [short guide](/en/getting-started/choose-a
 
 EyeAuras has a built-in AI chat. It sees the macro or script you have open, so you can ask what is wrong and how to make it better. [How to set up AI Assistant](/en/features/ai-assistant).
 
-![AI panel in EyeAuras](/assets/home/showcase-ai.png)
+![AI explains the Daily routine macro](/assets/home/showcase-ai.png)
 
 ## Your first macro in a couple of minutes
 
