@@ -141,9 +141,52 @@ If you have:
 - `0x10` to `Health`
 - `0x18` to `Mana`
 
-then the read looks like this:
+then the read looks like this (a fragment for an already opened `process` and a known absolute `playerBase`):
 
-A complete 64-bit-host example creates its own pointer chain:
+```csharp
+var health = process.Memory.Read<int>(playerBase + 0x10);
+var mana = process.Memory.Read<int>(playerBase + 0x18);
+```
+
+### What a pointer chain is
+
+A `pointer chain` is when an address holds not the value itself but a pointer to the next object.
+
+In plain terms:
+
+- address A leads to object B
+- inside B, at an offset, lies address C
+- inside C lies the value you need
+
+A typical route:
+
+1. read a pointer
+2. add an offset
+3. read a pointer again
+4. at the end, read the value itself
+
+![Pointer chain example from a static address to the HP value](https://s3.eyeauras.net/media/2026/04/memory-pointer-chain.svg)
+
+Written as code, the idea looks like this:
+
+```csharp
+var hp = process.Memory.ReadPointerChain<int>(
+    (IntPtr)0x140123456,
+    0x10,
+    0x20,
+    0x18);
+```
+
+The address and offsets are only an example. What matters is that every step either reads a pointer or, at the very end, reads an ordinary value.
+
+EyeAuras has ready-made methods for this:
+
+- `ReadPointer(...)`
+- `ReadPointer32(...)`
+- `ReadPointerChain<T>(...)`
+- `ReadPointerChain32<T>(...)`
+
+For a complete example, build a chain in your own buffer. This is the top level of an EyeAuras script with the memory module, written for a 64-bit host and 64-bit pointers:
 
 ```csharp
 using System;
