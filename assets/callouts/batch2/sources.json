@@ -580,6 +580,7 @@
     "macro-two-waits": {
       "source": "assets/home/showcase-macro.png",
       "sha256": "8b57038fa5fa50233da10962c4bf97d065692d53095a50912a37ab3ece8037e4",
+      "sourceRevision": "45fee20533707b8585c183baf18733adfab60fe2",
       "crop": [
         4,
         4,

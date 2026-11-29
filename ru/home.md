@@ -14,7 +14,7 @@ EyeAuras — это кликер с компьютерным зрением. О�
 
 [Скачайте EyeAuras](https://eyeauras.net/#downloads) и начните с одной простой задачи.
 
-![Главное окно EyeAuras с деревом поведения](/assets/home/showcase-hero-ru.png)
+![Главное окно EyeAuras с деревом поведения](/assets/home/showcase-hero.png)
 
 ## Три инструмента
 
@@ -24,7 +24,7 @@ EyeAuras — это кликер с компьютерным зрением. О�
 
 «Нажми, подожди, проверь, повтори». Если задачу можно так описать — берите макрос. [Как собрать макрос](/ru/macros/getting-started).
 
-![Макрос Daily routine в редакторе](/assets/home/showcase-macro-ru.png)
+![Макрос Daily routine в редакторе](/assets/home/showcase-macro.png)
 
 ### Аура — следить и реагировать
 
@@ -32,7 +32,7 @@ EyeAuras — это кликер с компьютерным зрением. О�
 
 Условия называются триггерами. Самый простой из них — [Fixed Value](/ru/triggers/fixed-value), с него удобно начать.
 
-![Аура Session monitor со звуковыми действиями](/assets/home/showcase-aura-ru.png)
+![Аура Session monitor со звуковыми действиями](/assets/home/showcase-aura.png)
 
 ### Дерево поведения — сложная логика
 
@@ -46,7 +46,7 @@ EyeAuras — это кликер с компьютерным зрением. О�
 
 В EyeAuras встроен чат с AI. Он видит открытый макрос или скрипт, поэтому можно спросить, что тут не так и как сделать лучше. [Как настроить AI Assistant](/ru/features/ai-assistant).
 
-![AI разбирает макрос Daily routine](/assets/home/showcase-ai-ru.png)
+![AI разбирает макрос Daily routine](/assets/home/showcase-ai.png)
 
 ## Первый макрос за пару минут
 
